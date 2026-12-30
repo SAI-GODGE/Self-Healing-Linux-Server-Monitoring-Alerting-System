@@ -175,7 +175,7 @@ linux-server-monitoring/
 ### 1️⃣ Clone Repository
 
 ```bash
-git clone https://github.com/SAI-GODGE/Major Project.git
+git clone https://github.com/SAI-GODGE/Self-Healing-Linux-Server-Monitoring-Alerting-System
 cd self-healing-linux-server
 ```
 
