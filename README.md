@@ -176,7 +176,7 @@ linux-server-monitoring/
 
 ```bash
 git clone https://github.com/SAI-GODGE/Self-Healing-Linux-Server-Monitoring-Alerting-System
-cd self-healing-linux-server
+cd Self-Healing-Linux-Server-Monitoring-Alerting-System
 ```
 
 ### 2️⃣ Make Scripts Executable
