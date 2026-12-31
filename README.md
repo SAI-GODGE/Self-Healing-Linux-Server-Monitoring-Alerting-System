@@ -152,15 +152,15 @@ flowchart TB
 
 ## 📂 Repository Structure
 ```text
-linux-server-monitoring/
+Self-Healing-Linux-Server-Monitoring-Alerting-System/
 │
 ├── 📄 README.md
 ├── 📄 .gitignore
 │
-├── 🐚 disk_monitor.sh
-├── 📲 disk_telegram_alert.sh
-├── 🔍 service_monitor.sh
-├── 🌐 apache_monitor.sh
+├── 🐚 config.sh
+├── 📲 disk_check.sh
+├── 🔍 service_check.sh
+├── 🌐 main.sh
 │
 ├── 📁 prometheus/
 │   └── ⚙️ prometheus.yml
